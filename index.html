@@ -281,7 +281,7 @@
           <div class="relative">
             <select id="namaMarketing" class="w-full input-dark px-4 py-3 text-xs font-bold text-cyan-300 rounded-xl appearance-none cursor-pointer">
               <option value="Admin" selected>Admin (Default)</option>
-              <option value="Tamu Fejri">Tamu Fejri</option>
+              <option value="Tamu Havis">Tamu Havis</option>
               <option value="Tamu Fei">Tamu Fei</option>
               <option value="Tamu Glendy">Tamu Glendy</option>
               <option value="Tamu Teguh">Tamu Teguh</option>
@@ -826,8 +826,8 @@
               <p id="mktFei" class="text-sm font-black text-cyan-400">0</p>
             </div>
             <div class="bg-slate-900/60 p-2 rounded-xl border border-slate-800">
-              <p class="text-[9px] text-slate-400">fejri</p>
-              <p id="mktFejri" class="text-sm font-black text-cyan-400">0</p>
+              <p class="text-[9px] text-slate-400">Havis</p>
+              <p id="mktHavis" class="text-sm font-black text-cyan-400">0</p>
             </div>
             <div class="bg-slate-900/60 p-2 rounded-xl border border-slate-800">
               <p class="text-[9px] text-slate-400">glendy</p>
@@ -2184,7 +2184,7 @@
         let expH = 0, expM = 0, expB = 0, expT = 0, expCashH = 0;
         let tunaiH = 0, tunaiCampurH = 0;
         let harianTunaiVal = 0, harianEwalletVal = 0, harianQrisVal = 0, harianTfCampurVal = 0, harianTunaiCampurVal = 0, harianTotalCampurVal = 0;
-        let mktCount = { admin: 0, fei: 0, fejri: 0, glendy: 0, teguh: 0, point: 0 };
+        let mktCount = { admin: 0, fei: 0, havis: 0, glendy: 0, teguh: 0, point: 0 };
 
         if (Array.isArray(globalGuestReports)) {
           globalGuestReports.forEach((item) => {
@@ -2220,7 +2220,7 @@
             if (dKey >= startMktStr && dKey <= endMktStr) {
               if (item.marketing && item.marketing !== "-") {
                 let m = item.marketing.trim().toLowerCase();
-                if (m.includes("fejri")) mktCount.fejri++;
+                if (m.includes("havis")) mktCount.havis++;
                 else if (m.includes("fei")) mktCount.fei++;
                 else if (m.includes("glendy")) mktCount.glendy++;
                 else if (m.includes("teguh")) mktCount.teguh++;
@@ -2285,7 +2285,7 @@
 
         setVal("mktAdmin", mktCount.admin);
         setVal("mktFei", mktCount.fei);
-        setVal("mktFejri", mktCount.fejri);
+        setVal("mktHavis", mktCount.havis);
         setVal("mktGlendy", mktCount.glendy);
         setVal("mktTeguh", mktCount.teguh);
         setVal("mktPoint", mktCount.point);
